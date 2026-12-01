@@ -41,7 +41,6 @@ Le tableau de bord permet d'explorer les données des bestsellers internationaux
 
 - `Dataset/` : informations et référence du jeu de données.
 - `PowerBI/` : fichier Power BI (.pbix).
-- `Documentation/` : rapport et méthodologie.
 - `Screenshots/` : captures des tableaux de bord.
 
 ## 👩‍💻 Réalisation
